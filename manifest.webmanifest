@@ -1,0 +1,27 @@
+{
+  "name": "VisaMOTion365 — Incorporation & Accounting",
+  "short_name": "VisaMOTion",
+  "description": "Online company incorporation, accounting and corporate secretarial services in Singapore.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#FFFBF2",
+  "theme_color": "#FFFBF2",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "/icon-32.png", "sizes": "32x32", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-64.png", "sizes": "64x64", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Incorporation", "short_name": "Incorporation", "url": "/sg/incorporation/" },
+    { "name": "Accounting", "short_name": "Accounting", "url": "/sg/accounting-services-singapore/" },
+    { "name": "Pricing", "short_name": "Pricing", "url": "/sg/pricing/" }
+  ]
+}

@@ -1,0 +1,186 @@
+/* ============================================================
+   FreeMilk.ai theme — milk cream canvas, white 24px cards,
+   black pill actions, soft sky/mint/peach accents,
+   frosted glass header and menus. Colour + surface only:
+   layout, spacing, type scale and content stay untouched.
+   ============================================================ */
+
+:root {
+  --paper: #fffbf2;
+  --cream: #fbf6ec;
+  --ink: #111111;
+  --muted: #6b6560;
+  --line: #eae3d8;
+  --blue: #111111;
+  --success: #2fb457;
+  --sky: #8ecbf5;
+  --mint: #a8e6b0;
+  --peach: #ffd9b3;
+  --fm-radius: 24px;
+  --fm-shadow: 0 1px 2px rgba(24, 20, 12, 0.04), 0 12px 28px -20px rgba(24, 20, 12, 0.22);
+}
+
+html,
+body {
+  background-color: #fffbf2 !important;
+  color: var(--ink) !important;
+}
+
+body {
+  background-image:
+    radial-gradient(900px 620px at 4% -8%, rgba(142, 203, 245, 0.34), transparent 62%),
+    radial-gradient(820px 560px at 98% -2%, rgba(255, 217, 179, 0.36), transparent 60%),
+    radial-gradient(780px 600px at 58% 104%, rgba(168, 230, 176, 0.28), transparent 62%) !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6,
+.section-heading, .hero-heading, .brand-logo {
+  color: var(--ink) !important;
+  letter-spacing: -0.028em;
+}
+
+p, li, small, .eyebrow, .footer-column a, .group-footer {
+  color: var(--muted);
+}
+.eyebrow { letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; }
+
+/* ---------- header: milk frosted glass ---------- */
+.site-header,
+.site-header.is-scrolled,
+.header-home {
+  background: rgba(255, 251, 242, 0.72) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(28px) saturate(180%);
+  border-bottom: 1px solid var(--line) !important;
+  box-shadow: 0 1px 2px rgba(24, 20, 12, 0.04), 0 16px 36px -30px rgba(24, 20, 12, 0.45) !important;
+}
+
+.nav-link, .login-link, .country-button {
+  color: var(--ink) !important;
+  font-weight: 600;
+}
+.nav-link:hover, .login-link:hover, .country-button:hover { color: #000 !important; }
+
+/* ---------- hero: very soft sky / mint / peach wash ---------- */
+.home-hero,
+.hero,
+[class*="hero"] {
+  background:
+    radial-gradient(110% 110% at 6% 0%, rgba(142, 203, 245, 0.42), transparent 58%),
+    radial-gradient(100% 100% at 96% 4%, rgba(255, 217, 179, 0.44), transparent 58%),
+    radial-gradient(90% 90% at 52% 100%, rgba(168, 230, 176, 0.34), transparent 60%),
+    linear-gradient(180deg, #fffdf7 0%, #fffbf2 100%) !important;
+  border-bottom: 1px solid var(--line);
+}
+
+/* ---------- actions: black pill primary, milk secondary ---------- */
+.button,
+.button-primary,
+.button-outline,
+button.button,
+a.button {
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em;
+  transition: transform .22s cubic-bezier(.34, 1.4, .5, 1), box-shadow .22s ease, background .18s ease;
+}
+
+.button-primary,
+a.button-primary,
+button.button-primary {
+  background: #111111 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: 1px solid #111111 !important;
+  box-shadow: 0 12px 26px -16px rgba(17, 17, 17, 0.55) !important;
+}
+.button-primary:hover { filter: none !important; transform: translateY(-1px); background: #000 !important; }
+.button-primary:active { transform: scale(.97); }
+
+.button-outline,
+a.button-outline {
+  background: #f3efe8 !important;
+  color: #111111 !important;
+  border: 1px solid var(--line) !important;
+  box-shadow: none !important;
+}
+.button-outline:hover { background: #ece6db !important; color: #111 !important; }
+
+.nav-cta { background: #111111 !important; color: #fff !important; border-radius: 999px !important; }
+
+/* ---------- cards: white, 24px, hairline, soft shadow ---------- */
+.card,
+.service-card,
+.testimonial,
+.pricing-card,
+.faq-item,
+.service-choice,
+.service-choice-art,
+.audience-row,
+.why-row,
+.audience-photo,
+.why-photo,
+[class*="card"],
+[class*="-card"] {
+  background: #ffffff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: var(--fm-radius) !important;
+  box-shadow: var(--fm-shadow) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  overflow: hidden;
+}
+
+.service-choice { transition: transform .26s cubic-bezier(.34, 1.4, .5, 1), box-shadow .26s ease; }
+.service-choice:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(24,20,12,.05), 0 20px 40px -26px rgba(24,20,12,.3) !important; }
+
+/* images inside cards keep the rounded corners */
+.card img, .service-choice img, .audience-photo img, .why-photo img { border-radius: 18px; }
+
+/* ---------- menus and popovers: frosted glass ---------- */
+.mega-menu,
+.desktop-mega-menu,
+.mobile-menu,
+[class*="menu"]:not(.nav-link),
+[role="dialog"] {
+  background: rgba(255, 255, 255, 0.72) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(170%);
+  backdrop-filter: blur(28px) saturate(170%);
+  border: 1px solid var(--line) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 24px 60px -34px rgba(24, 20, 12, 0.5) !important;
+}
+
+/* ---------- links, chips, ratings ---------- */
+a { color: inherit; }
+.text-link, .choice-links a { color: #111 !important; border-bottom-color: var(--line) !important; }
+.text-link:hover, .choice-links a:hover { color: #000 !important; border-bottom-color: #111 !important; }
+
+.google-rating, .rating-line, .rating-number { color: var(--ink) !important; }
+
+::selection { background: rgba(142, 203, 245, 0.4); }
+
+/* ---------- footer ---------- */
+footer, .site-footer {
+  background: linear-gradient(180deg, rgba(255, 253, 247, 0.95), #fbf6ec) !important;
+  border-top: 1px solid var(--line) !important;
+  color: var(--muted) !important;
+}
+.site-footer h4, .footer-column h4 { color: var(--ink) !important; }
+
+/* ---------- mobile-first polish ---------- */
+@media (max-width: 640px) {
+  .container { padding-left: 18px; padding-right: 18px; }
+  .section-pad { padding-top: 44px; padding-bottom: 44px; }
+  .button, .button-primary, .button-outline { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; }
+  h1 { font-size: clamp(30px, 8vw, 40px) !important; line-height: 1.1 !important; }
+  h2, .section-heading { font-size: clamp(24px, 6.4vw, 32px) !important; line-height: 1.14 !important; }
+  p { font-size: 16px !important; line-height: 1.55 !important; }
+}
+
+/* static export safety: never leave content invisible */
+[style*="opacity:0"] { opacity: 1 !important; transform: none !important; }
