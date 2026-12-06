@@ -238,3 +238,11 @@ footer, .site-footer {
 @media (prefers-reduced-motion: reduce) {
   .fm-media > img { transition: none; }
 }
+
+/* wide closing photo band on utility and legal pages */
+.fm-band-wrap { margin: 8px auto 40px; }
+.fm-media.fm-band { aspect-ratio: 21 / 9; border-radius: 24px; }
+@media (max-width: 640px) {
+  .fm-media.fm-band { aspect-ratio: 16 / 10; border-radius: 20px; }
+  .fm-band-wrap { margin-bottom: 28px; }
+}
