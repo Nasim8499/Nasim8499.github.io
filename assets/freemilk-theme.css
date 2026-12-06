@@ -191,29 +191,37 @@ footer, .site-footer {
 /* ---------- wordmark ---------- */
 .fm-logo { height: 26px; width: auto; display: block; }
 
-/* ---------- infographic cards replace every stock photo ---------- */
-.fm-info {
+/* ---------- real photo cards in every image slot ---------- */
+.fm-media {
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 4 / 3;
   position: relative;
   overflow: hidden;
   border-radius: 24px;
   border: 1px solid var(--line);
-  background: #fffbf2;
-  box-shadow: 0 1px 2px rgba(24, 20, 12, 0.04), 0 14px 30px -22px rgba(24, 20, 12, 0.3);
+  background: #f3efe8;
+  box-shadow: 0 1px 2px rgba(24, 20, 12, 0.05), 0 16px 34px -24px rgba(24, 20, 12, 0.35);
 }
-.fm-info > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.fm-media > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .5s cubic-bezier(.22, .61, .36, 1);
+}
+.fm-media:hover > img { transform: scale(1.03); }
 
-.fm-info.why-photo { aspect-ratio: 4 / 3; }
-.fm-info.audience-illustration { aspect-ratio: 16 / 10; }
-.fm-info.article-cover { aspect-ratio: 16 / 9; }
-.fm-info.careers-hero-image { aspect-ratio: 16 / 9; }
-.fm-info.service-choice-art { aspect-ratio: 4 / 3; }
+.fm-media.why-photo { aspect-ratio: 4 / 3; }
+.fm-media.audience-illustration { aspect-ratio: 16 / 10; }
+.fm-media.article-cover { aspect-ratio: 16 / 9; }
+.fm-media.careers-hero-image { aspect-ratio: 16 / 9; }
+.fm-media.service-choice-art { aspect-ratio: 4 / 3; }
 
-/* the tiny inline marks that sat inside headings */
-.fm-info.inline-scissors,
-.fm-info.inline-faces {
+/* the small inline marks that sit inside headings */
+.fm-media.inline-scissors,
+.fm-media.inline-faces {
   display: inline-block;
   width: 104px;
   height: 64px;
@@ -224,6 +232,9 @@ footer, .site-footer {
   box-shadow: none;
 }
 @media (max-width: 640px) {
-  .fm-info.inline-scissors, .fm-info.inline-faces { width: 76px; height: 48px; vertical-align: -8px; }
-  .fm-info { border-radius: 20px; }
+  .fm-media.inline-scissors, .fm-media.inline-faces { width: 78px; height: 50px; vertical-align: -8px; }
+  .fm-media { border-radius: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fm-media > img { transition: none; }
 }
